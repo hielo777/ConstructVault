@@ -275,6 +275,7 @@ A million thanks to the [Construct community](https://www.construct.net/en/forum
 - Gearbox (1).c3p
 - Gearbox.c3p
 - grab the stick.c3p
+- GuttedKoopaProject.c3p
 
 <p align="right">(<a href="#readme-top">⬆  back to top  ⬆</a>)</p>
 </details>
@@ -675,26 +676,28 @@ A million thanks to the [Construct community](https://www.construct.net/en/forum
 <!--
 Template for individual projects detail:
 
-### 📁 File: arch_3dmesh.c3p
+
+### 📁 File: 
 **⚙️ Engine:** Construct 3
 
 **🗂️ Category:** 3D, 2.5D, 3D Camera
 
 **ℹ️ Overview**
-- The project takes a simple Sprite and generates a 3d arch. 
-- Every tick the arch is being rotated modifying the position of the 3d camera object.
+- The project 
  
 
 **💥 Problem / Purpose**
-- Creating a 3D object using a simple 2D Sprite
-- Rotating the 3D camera to showcase an object
+- Creating a 
 
 **🪛 Implementation**
 
 **🔭 Key Concepts**
 
 **🔍 Original Source**
-https://www.construct.net/en/forum/construct-3/how-do-i-8/create-3d-object-179806#forumPost1100471
+
+
+
+---
 
 
 -->
