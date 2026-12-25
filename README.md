@@ -224,6 +224,7 @@ A million thanks to the [Construct community](https://www.construct.net/en/forum
 - Easy_EnemyChase_Example (1).c3p
 - Easy_EnemyChase_Example.c3p
 - efficient_pad border_area.capx
+- encircle_enemies.c3p
 - enter_left.capx
 - ErrorTest.c3p
 - ExpandingImageTrick.c3p
